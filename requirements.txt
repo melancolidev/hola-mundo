@@ -1,0 +1,3 @@
+# Requisitos del proyecto
+# Añade aquí tus dependencias, por ejemplo:
+# requests>=2.25.0
